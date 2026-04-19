@@ -1,0 +1,22 @@
+{
+  "name": "spotify-notes",
+  "metadata": {
+    "description": "Single-plugin marketplace for spotify-notes."
+  },
+  "owner": {
+    "name": "Cody Hergenroeder",
+    "email": "plugins@codyh.xyz"
+  },
+  "plugins": [
+    {
+      "name": "spotify-notes",
+      "description": "Take timestamped notes on whatever you're listening to right now on Spotify, from inside Claude Code — no auth, no context switch.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Cody Hergenroeder",
+        "email": "plugins@codyh.xyz"
+      }
+    }
+  ]
+}

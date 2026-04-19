@@ -1,0 +1,20 @@
+{
+  "name": "spotify-notes",
+  "description": "Take timestamped notes on whatever you're listening to right now on Spotify, from inside Claude Code — no auth, no context switch.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Cody Hergenroeder",
+    "email": "plugins@codyh.xyz"
+  },
+  "homepage": "https://github.com/codyhxyz/spotify-notes-plugin",
+  "repository": "https://github.com/codyhxyz/spotify-notes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "spotify",
+    "notes",
+    "music",
+    "journaling",
+    "now-playing"
+  ]
+}
