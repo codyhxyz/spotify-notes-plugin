@@ -2,6 +2,8 @@
 
 A Claude Code plugin for keeping a private journal on whatever Spotify is playing, from inside your terminal, with no auth dance.
 
+<p align="center"><img src="docs/hero.gif" alt="spotify-notes demo — take a note on the current Spotify track, recall it later" width="100%"></p>
+
 ## Before → After
 
 **Before.** You hear a moment in a song. You know the thought will be gone in forty seconds. You swipe out of Spotify, open Notes, fumble the song title, type a half-sentence, swipe back, already can't remember what you noticed.
