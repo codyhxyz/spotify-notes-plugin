@@ -22,16 +22,8 @@ github.com/codyhxyz/spotify-notes-plugin
 
 - Claude Code + Spotify desktop app + AppleScript = song journal that lives in your terminal. `note: that held-breath piano` → per-track markdown file. `find my notes about piano` → grep across every song you've ever annotated. github.com/codyhxyz/spotify-notes-plugin
 
-<!--
-  OG card (1200×630 social-preview for Twitter / Slack / iMessage / LinkedIn):
+## Social preview
 
-  Run the `og-card` skill to generate one. It interviews you for tagline /
-  subtitle / accent / theme, writes marketing/og.config.mjs, and rasterizes
-  assets/og.png via @resvg/resvg-js. Ask Claude:
+`assets/og.png` (1200×630, dark + Spotify green). Generated via the `og-card` skill from `marketing/og.config.mjs`. To refresh: edit the config file, then run `/Users/codyhergenroeder/.claude/plugins/cache/codyhxyz-plugins/create-claude-plugin/0.4.0/skills/og-card/scripts/render.sh marketing/og.config.mjs`.
 
-      "make an og card for this plugin"
-
-  After rendering, upload assets/og.png manually at:
-      https://github.com/codyhxyz/spotify-notes-plugin/settings → Social preview → Edit
-  (GitHub has no API for this slot.)
--->
+**Upload to GitHub** (one-time, manual — no API): https://github.com/codyhxyz/spotify-notes-plugin/settings → *Social preview* → *Edit* → upload `assets/og.png`.
